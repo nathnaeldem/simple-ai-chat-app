@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat",
+  "description": "A streamlined, real-time AI chat interface powered by Google's Gemini 2.5 Flash model.",
+  "requestFramePermissions": []
+}
